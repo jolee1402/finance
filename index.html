@@ -1,8 +1,8 @@
 <!DOCTYPE html>
-<html lang='en'>
+<html lang="en">
 <head>
-    <meta charset='UTF-8'>
-    <meta name='viewport' content='width=device-width, initial-scale=1.0'>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Finance Tracker</title>
     <style>
         .notification {
@@ -11,15 +11,26 @@
             border-radius: 5px;
             color: white;
         }
-        .wasteful {
-            background-color: red;
-        }
-        .normal {
-            background-color: orange;
-        }
-        .economical {
-            background-color: green;
-        }
+        .wasteful { background-color: red; }
+        .normal { background-color: orange; }
+        .economical { background-color: green; }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Finance Tracker</h1>
+    <div id="notifications">
+        <div class="notification wasteful">
+            Activity: Unnecessary Gadget Purchase - Status: Wasteful
+        </div>
+        <div class="notification normal">
+            Activity: Monthly Utility Bill - Status: Normal
+        </div>
+        <div class="notification economical">
+            Activity: Groceries - Status: Economical
+        </div>
+    </div>
+</body>
+</html>
     </style>
 </head>
 <body>
