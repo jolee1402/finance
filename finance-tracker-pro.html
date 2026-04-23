@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Finance Tracker Pro</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: linear-gradient(135deg, rgba(255,255,255,0.1), rgba(0,0,0,0.1));
+            color: #333;
+            transition: background 0.5s ease-in-out;
+        }
+        /* Glassmorphism effect for the header */
+        header {
+            background: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+        }
+        h1 {
+            color: #fff;
+            text-align: center;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(to right, #ff7e5f, #feb47b);
+            border-radius: 10px;
+            display: inline-block;
+        }
+        /* Authentication section */
+        .auth {
+            max-width: 400px;
+            margin: 20px auto;
+            padding: 20px;
+            background: rgba(255, 255, 255, 0.8);
+            border-radius: 15px;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        }
+        /* Forms and inputs */
+        .form-group {
+            margin: 15px 0;
+        }
+        /* Button styles */
+        button {
+            background: linear-gradient(to right, #feb47b, #ff7e5f);
+            color: white;
+            padding: 10px 15px;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+            transition: background 0.3s ease;
+        }
+        button:hover {
+            background: linear-gradient(to right, #ff7e5f, #feb47b);
+        }
+        /* Responsive layout */
+        @media (max-width: 600px) {
+            body {
+                padding: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Finance Tracker Pro</h1>
+    </header>
+    <div class="auth">
+        <h2>Authentication</h2>
+        <form id="authForm">
+            <div class="form-group">
+                <input type="text" placeholder="Username" required />
+            </div>
+            <div class="form-group">
+                <input type="password" placeholder="Password" required />
+            </div>
+            <button type="submit">Login</button>
+            <button type="button">Register</button>
+            <button type="button">Logout</button>
+        </form>
+    </div>
+    <div id="exchangeRateFetcher">
+        <h2>Exchange Rate Fetcher</h2>
+        <!-- Fetch and display exchange rates here -->
+    </div>
+    <div id="transactionInput">
+        <h2>Transaction Input</h2>
+        <form id="transactionForm">
+            <div class="form-group">
+                <input type="number" placeholder="Amount" required />
+            </div>
+            <div class="form-group">
+                <select required>
+                    <option value="IDR">IDR</option>
+                    <option value="USD">USD</option>
+                    <option value="EUR">EUR</option>
+                    <option value="CNY">CNY</option>
+                    <option value="JPY">JPY</option>
+                    <option value="SGD">SGD</option>
+                    <option value="HKD">HKD</option>
+                </select>
+            </div>
+            <button type="submit">Add Transaction</button>
+        </form>
+    </div>
+    <div id="balanceDisplay">
+        <h2>Balance</h2>
+        <!-- Balance display cards here -->
+    </div>
+    <div id="chart">
+        <h2>Income/Expense Visualization</h2>
+        <!-- Doughnut chart for visualizing expenses/income here -->
+    </div>
+    <div id="transactionHistory">
+        <h2>Transaction History</h2>
+        <table>
+            <thead>
+                <tr>
+                    <th>Date</th>
+                    <th>Amount</th>
+                    <th>Currency</th>
+                    <th>Description</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                <!-- Transaction history will be populated here -->
+            </tbody>
+        </table>
+        <input type="text" placeholder="Search Transactions" />
+        <button>Filter</button>
+    </div>
+    <script>
+        // Placeholder for Firebase authentication
+        // Placeholder for fetching exchange rates and transactions
+    </script>
+</body>
+</html>
